@@ -1,0 +1,42 @@
+﻿# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local development
+*.log
+.env
+instance/
+
+# Deployment files (keep these commented out since we want them in repo)
+# app.yaml
+# cloudbuild.yaml
+
+# Backup files
+backup/
+*.backup
+*.bak
+*~
+
+# App Engine generated files
+.gcloudignore
+
+# Temporary files
+temp-extract/
+*.zip
+*.exe
