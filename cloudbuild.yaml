@@ -1,16 +1,6 @@
-﻿steps:
-  # Build step - install dependencies
-  - name: 'python:3.11'
-    entrypoint: pip
-    args: ['install', '-r', 'requirements.txt', '--user']
-
-  # Deploy to App Engine
-  - name: 'gcr.io/cloud-builders/gcloud'
-    args: ['app', 'deploy', '--quiet']
-
-# Optional: Specify timeout
+steps:
+- name: 'gcr.io/cloud-builders/gcloud'
+  args: ['app', 'deploy', '--quiet']
 timeout: '1200s'
-
-# Optional: Specify substitutions for different environments
 options:
   logging: CLOUD_LOGGING_ONLY
